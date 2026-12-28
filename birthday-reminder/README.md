@@ -15,8 +15,7 @@ npm run wdio
 
 <img src="./public/me-and-mia.jpeg" alt="me" width="150"/>
 
-- 🔭 I’m the founder of [Ultimate QA](https://ultimateqa.com/) a Sr Solutions Architect at [Sauce Labs](https://saucelabs.com/)
-- 👨‍💻 I’m currently working on [Sauce Bindings](https://github.com/saucelabs/sauce_bindings)
+- 🔭 I’m a Staff Developer Advocate at [Temporal](https://temporal.io/) and the founder of [Ultimate QA](https://ultimateqa.com/)
 - 💬 Ask me about environmentalism, veganism, test automation, and fitness
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I'm a vegan that's super pasionate about saving the planet, saving animals, and helping underpriveleged communities
